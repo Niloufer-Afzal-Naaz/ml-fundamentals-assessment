@@ -1,0 +1,31 @@
+{
+  "n_rows": 1200,
+  "n_cols": 8,
+  "missing_before": {
+    "customer_id": 0,
+    "tenure_months": 0,
+    "monthly_charges": 36,
+    "support_tickets": 0,
+    "usage_score": 24,
+    "plan_tier": 0,
+    "region": 0,
+    "churned": 0
+  },
+  "outliers_capped_monthly_charges": 13,
+  "iqr_upper_fence": 124.08,
+  "overall_churn_rate": 0.1883,
+  "bootstrap_95_ci": [
+    0.1675,
+    0.2117
+  ],
+  "welch_t_stat": 2.5759,
+  "welch_p_val": 0.0104,
+  "mann_whitney_p_val": 0.008415,
+  "chi2_stat": 2.0543,
+  "chi2_dof": 3,
+  "chi2_p_val": 0.5612,
+  "pearson_tenure_usage_r": 0.3816,
+  "pearson_tenure_usage_p": 6.967e-43,
+  "spearman_tickets_churn_rho": 0.1399,
+  "spearman_tickets_churn_p": 1.152e-06
+}
